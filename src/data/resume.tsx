@@ -146,6 +146,11 @@ export const DATA = {
           href: 'https://antaryami.com.au/',
           icon: <Icons.globe className='size-3' />,
         },
+        {
+          type: 'Play Store',
+          href: 'https://play.google.com/store/apps/details?id=com.antaryami.app',
+          icon: <Icons.play className='size-3' />,
+        },
       ],
       image: '/projects/Antaryami.png',
       video: '',
