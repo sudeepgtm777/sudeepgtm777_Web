@@ -264,7 +264,7 @@ export const DATA = {
       image: '/projects/MeditationForBeginners.png',
       video: '',
     },
-    {
+    /* {
       title: 'Singing Bowl Australia',
       href: 'https://singingbowlaustralia.com/',
       dates: '2025 - Present',
@@ -281,7 +281,7 @@ export const DATA = {
       ],
       image: '/projects/SingingBowlAustralia.png',
       video: '',
-    },
+    }, */
     {
       title: 'Soham Collective',
       href: 'https://sohamcollective.com/',
@@ -318,7 +318,7 @@ export const DATA = {
       image: '/projects/GuidedSleepMeditation.png',
       video: '',
     },
-    {
+    /* {
       title: 'Spiritual Coaching Guide',
       href: 'https://spiritualcoachingguide.com/',
       dates: '2025 - Present',
@@ -353,7 +353,7 @@ export const DATA = {
       ],
       image: '/projects/ZenoshoEnergy.png',
       video: '',
-    },
+    }, */
     {
       title: 'DineFlow',
       href: 'https://dine-flow-gamma-one.vercel.app',
