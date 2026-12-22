@@ -8,15 +8,11 @@ import { Badge } from '@/components/ui/badge';
 import { DATA } from '@/data/resume';
 import Link from 'next/link';
 import Markdown from 'react-markdown';
-import GitHubCalendar from 'react-github-calendar';
 import Image from 'next/image';
 import { BlogCard } from '@/components/BlogCard';
+import { ContributionsCalendar } from '@/components/contributions-calendar';
 
 const BLUR_FADE_DELAY = 0.04;
-
-const darkTheme = {
-  dark: ['#161b22', '#0e4429', '#006d32', '#26a641', '#39d353'],
-};
 
 export default function Page() {
   return (
@@ -174,13 +170,7 @@ export default function Page() {
             <h2 className='text-xl font-bold'>Github Contributions</h2>
           </BlurFade>
           <BlurFade delay={BLUR_FADE_DELAY * 10}>
-            <GitHubCalendar
-              username='sudeepgtm777'
-              blockSize={10}
-              blockMargin={3}
-              theme={darkTheme}
-              colorScheme='dark'
-            />
+            <ContributionsCalendar />
           </BlurFade>
         </div>
       </section>
