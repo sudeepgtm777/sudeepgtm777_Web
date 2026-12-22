@@ -246,7 +246,7 @@ export const DATA = {
       image: '/projects/PrakashBhattari.png',
       video: '',
     },
-    {
+    /* {
       title: 'Meditation for Beginners',
       href: 'https://meditationforbeginners.com/',
       dates: '2025 - Present',
@@ -263,7 +263,7 @@ export const DATA = {
       ],
       image: '/projects/MeditationForBeginners.png',
       video: '',
-    },
+    }, */
     /* {
       title: 'Singing Bowl Australia',
       href: 'https://singingbowlaustralia.com/',
