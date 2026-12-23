@@ -81,7 +81,7 @@ export const DATA = {
       title: 'Fullstack Developer, Remote',
       logoUrl: '/logos/sada.png',
       start: 'May 2025',
-      end: 'Present',
+      end: 'Oct 2026',
       description:
         'Building and shipping full-stack features for client products. Working across the stack with modern web technologies in a remote role.',
     },
@@ -127,7 +127,7 @@ export const DATA = {
     {
       title: 'Antaryami',
       href: 'https://antaryami.com.au/',
-      dates: '2025 - Present',
+      dates: '2025 - 2026',
       active: true,
       description:
         'Vedic astrology platform for Kundali charts, Jyotishi consultations, matching, Panchang, and AI chart Q&A — in English and Nepali.',
@@ -158,7 +158,7 @@ export const DATA = {
     {
       title: 'Soham Inner Calm',
       href: 'https://sohaminnercalm.com',
-      dates: '2025 - Present',
+      dates: '2025 - 2026',
       active: true,
       description:
         'Meditation and mindfulness platform for courses, challenges, guided sessions, and AI-assisted inner work — bridging scalable product systems with human depth.',
@@ -195,7 +195,7 @@ export const DATA = {
     {
       title: 'Sada Creatives',
       href: 'https://sadacreatives.com/',
-      dates: '2025 - Present',
+      dates: '2025 - 2026',
       active: true,
       description:
         'In-house design and software studio for websites, applications, and interfaces — designed, built, and shipped by one team.',
@@ -213,7 +213,7 @@ export const DATA = {
     {
       title: 'Guided Anxiety Meditation',
       href: 'https://guidedanxietymeditation.com/',
-      dates: '2025 - Present',
+      dates: '2025 - 2026',
       active: true,
       description:
         'Free guided meditations and breathing tools for anxiety — short sessions to settle the body and slow the mind, no app needed.',
@@ -231,7 +231,7 @@ export const DATA = {
     {
       title: 'Prakash Bhattarai',
       href: 'https://prakashbhattarai.com/',
-      dates: '2025 - Present',
+      dates: '2025 - 2026',
       active: true,
       description:
         'Community hub for meditation, Jyotish, courses, and spiritual communities — discover groups or apply to start your own.',
@@ -249,7 +249,7 @@ export const DATA = {
     /* {
       title: 'Meditation for Beginners',
       href: 'https://meditationforbeginners.com/',
-      dates: '2025 - Present',
+      dates: '2025 - 2026',
       active: true,
       description:
         'Beginner meditation platform with Anahat Naad and AUM — courses, events, and community to start a quieter inner practice.',
@@ -267,7 +267,7 @@ export const DATA = {
     /* {
       title: 'Singing Bowl Australia',
       href: 'https://singingbowlaustralia.com/',
-      dates: '2025 - Present',
+      dates: '2025 - 2026',
       active: true,
       description:
         'Tibetan singing bowls and sound baths — listen free, book a session, and explore bowls in Australia.',
@@ -285,7 +285,7 @@ export const DATA = {
     {
       title: 'Soham Collective',
       href: 'https://sohamcollective.com/',
-      dates: '2025 - Present',
+      dates: '2025 - 2026',
       active: true,
       description:
         'Australian company building meditation, Vedic astrology, and community products that help people slow down, look inward, and grow together.',
@@ -303,7 +303,7 @@ export const DATA = {
     {
       title: 'Guided Sleep Meditation',
       href: 'https://guidedsleepmeditation.com/',
-      dates: '2025 - Present',
+      dates: '2025 - 2026',
       active: true,
       description:
         'Free sleep meditations, Yoga Nidra, and calming sleep sounds to quiet a busy mind and help you drift off — no app needed.',
@@ -321,7 +321,7 @@ export const DATA = {
     /* {
       title: 'Spiritual Coaching Guide',
       href: 'https://spiritualcoachingguide.com/',
-      dates: '2025 - Present',
+      dates: '2025 - 2026',
       active: true,
       description:
         'Clear, honest guidance on spiritual awakening, meditation, and finding the right support — grounded, practical, and without the hype.',
@@ -339,7 +339,7 @@ export const DATA = {
     {
       title: 'Zen Osho Energy',
       href: 'https://zenoshoenergy.com.au/',
-      dates: '2025 - Present',
+      dates: '2025 - 2026',
       active: true,
       description:
         'Hypnotherapy in Canberra and online to ease anxiety and stress, break unwanted habits, and build lasting confidence.',
