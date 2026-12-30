@@ -446,7 +446,7 @@ export const DATA = {
     },
     {
       title: 'TravelEase',
-      href: 'https://https://travel-ease-bice.vercel.app',
+      href: 'https://travel-ease-bice.vercel.app',
       dates: 'Jul 2025',
       active: true,
       description:
